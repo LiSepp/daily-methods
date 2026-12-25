@@ -16,6 +16,7 @@
 <!-- INDEX: 从最新到最早，保留历史条目；方法重访注明新增证据，并链接旧条目。 -->
 | 日期 | 方法 | 来源人物或组织 | 领域 | 核心原则 | 参考资料 | 反馈 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | [003. 先组图，后精修](methods/2026/2026-12-25.md) | 罗伯特·弗兰克 | 摄影、审美与创作 | 先并排比较、筛选和组织候选作品，再投入精修 | [原始板面](https://www.nga.gov/artworks/83908-die-menschen-people-25-34) · [早年实践](https://www.nga.gov/switzerland-1941-1946) · [收藏档案](https://www.nga.gov/artists/robert-frank-collection) | 未评价 |
 | 2026-12-24 | [002. 交接复述法](methods/2026/2026-12-24.md) | Amy J. Starmer 与 I-PASS 研究团队 | 沟通、组织与质量管理 | 接手人用自己的话复述后续任务，提前发现理解偏差 | [2014 年原始研究](https://pubmed.ncbi.nlm.nih.gov/25372088/) · [2016 年访谈](https://psnet.ahrq.gov/perspective/conversation-amy-j-starmer-md-mph) | 未评价 |
 | 2026-12-23 | [001. 反证备忘录](methods/2026/2026-12-23.md) | 查尔斯·达尔文 | 思考、判断与科学研究 | 即时记录与当前判断相冲突的可靠证据 | [自传手稿](https://darwin-online.org.uk/converted/manuscripts/Darwin_C_R_CUL-DAR53.2.143-146.html) · [《物种起源》](https://darwin-online.org.uk/converted/published/1859_Origin_F373/1859_Origin_F373.html) · [1984 年实验](https://pubmed.ncbi.nlm.nih.gov/6527215/) | 未评价 |
 
