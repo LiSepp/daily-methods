@@ -63,6 +63,7 @@
 <!-- INDEX: 从最新到最早，保留历史条目；方法重访注明新增证据，并链接旧条目。 -->
 | 日期 | 方法 | 来源人物或组织 | 领域 | 核心原则 | 参考资料 | 反馈 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 | [005. 把意图绑定到具体时刻](methods/2026/2026-12-27.md) | Katherine L. Milkman 等、Evive Health | 执行力、行为设计与生活管理 | 提前明确在什么时刻或场景下开始行动，而不只是提醒自己要做 | [2011 原始论文](https://pubmed.ncbi.nlm.nih.gov/21670283/) · [1997 原始研究](https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/gollwitzer_brandstatter_1997_-_implementation_intentions_effective_goal_pursuit.pdf) | 未评价 |
 | 2026-12-26 | [004. 局部接管法](methods/2026/2026-12-26.md) | Martin Fowler、Shopify 工程团队 | 工程设计、技术创新与决策 | 先验证一个独立功能值得替换，再扩大新方案的职责范围 | [2004 原文](https://www.martinfowler.com/bliki/OriginalStranglerFigApplication.html) · [2024 更新](https://martinfowler.com/bliki/StranglerFigApplication.html) · [Shopify 实践](https://shopify.engineering/refactoring-legacy-code-strangler-fig-pattern) | 未评价 |
 | 2026-12-25 | [003. 先组图，后精修](methods/2026/2026-12-25.md) | 罗伯特·弗兰克 | 摄影、审美与创作 | 先并排比较、筛选和组织候选作品，再投入精修 | [原始板面](https://www.nga.gov/artworks/83908-die-menschen-people-25-34) · [早年实践](https://www.nga.gov/switzerland-1941-1946) · [收藏档案](https://www.nga.gov/artists/robert-frank-collection) | 未评价 |
 | 2026-12-24 | [002. 交接复述法](methods/2026/2026-12-24.md) | Amy J. Starmer 与 I-PASS 研究团队 | 沟通、组织与质量管理 | 接手人用自己的话复述后续任务，提前发现理解偏差 | [2014 年原始研究](https://pubmed.ncbi.nlm.nih.gov/25372088/) · [2016 年访谈](https://psnet.ahrq.gov/perspective/conversation-amy-j-starmer-md-mph) | 未评价 |
