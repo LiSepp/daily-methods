@@ -63,6 +63,7 @@
 <!-- INDEX: 从最新到最早，保留历史条目；方法重访注明新增证据，并链接旧条目。 -->
 | 日期 | 方法 | 来源人物或组织 | 领域 | 核心原则 | 参考资料 | 反馈 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | [009. 先限制在制任务，再开始新任务](methods/2026/2026-12-31.md) | David J. Anderson、Dragos Dumitriu 与微软 XIT 团队 | 工作效率、组织管理与个人项目管理 | 新任务启动取决于已有任务释放的容量 | [2005 原始案例](https://doczz.net/doc/7996551/worst-to-best-in-9-months--implementing-a-drum) · [作者回顾](https://djaa.com/brief-history-kanban-knowledge-work/) · [1961 原始论文](https://doi.org/10.1287/opre.9.3.383) | 未评价 |
 | 2026-12-30 | [008. 从成功结果倒推故障](methods/2026/2026-12-30.md) | Peter Alvaro 等、Netflix 工程团队 | 工程可靠性、风险控制与流程设计 | 沿实际成功路径倒推相关故障，检验备用路径与共同依赖 | [2015 原始论文](https://people.ucsc.edu/~palvaro/molly.pdf) · [2016 Netflix 实践](https://netflixtechblog.com/automated-failure-testing-86c1b8bc841f) · [2016 原始工程研究](https://people.ucsc.edu/~palvaro/socc16.pdf) | 未评价 |
 | 2026-12-29 | [007. 反馈分析法](methods/2026/2026-12-29.md) | 彼得·德鲁克 | 自我管理、决策与职业发展 | 事前留下可检验预期，事后以实际结果识别优势与判断偏差 | [1999/2005 原文](https://hbr.org/2005/01/managing-oneself) · [1975 原始研究](https://doi.org/10.1016/0030-5073(75)90002-1) | 未评价 |
 | 2026-12-28 | [006. 寻找自然形成的对照组](methods/2026/2026-12-28.md) | 约翰·斯诺 | 科学研究、因果判断与质量管理 | 先比较条件尽可能相近、仅目标因素不同的对象，再判断原因 | [1855 年原著](https://www.gutenberg.org/files/72894/72894-h/72894-h.htm) · [CDC 教材](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section2.html) | 未评价 |
